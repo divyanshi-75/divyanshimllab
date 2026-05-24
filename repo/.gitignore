@@ -1,0 +1,10 @@
+# Next.js
+.next/
+out/
+node_modules/
+package-lock.json
+
+# Misc
+.DS_Store
+*.pem
+.env*.local
